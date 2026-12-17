@@ -1,28 +1,61 @@
-# southdog0311
+<p align="center">
+  <img src="assets/coastline.svg" width="100%" alt="徐文献 · southdog0311 · 國立中山大學電機工程">
+</p>
 
-southdog0311 的 GitHub 個人檔案介紹與作品入口。
+<p align="center">
+  <strong>徐文献　／　國立中山大學電機工程碩士</strong><br>
+  <a href="mailto:sam2227219@gmail.com">sam2227219@gmail.com</a>　·　<a href="https://github.com/southdog0311?tab=repositories">所有作品 ↗</a>
+</p>
 
-## 專案導覽與使用方式
+我喜歡把日常遇到的問題做成可以操作的原型。幾個人共用冰箱時，怎麼知道哪份食物可以拿？這個問題在 **FridgeMates** 裡，變成了取用詢問、預留與庫存同步三個功能。
 
-此同名儲存庫使用 README 展示 GitHub 個人介紹。既有聯絡方式與統計圖片保留於下方。
+除了 Android 開發，我也用 Verilog 設計數位電路、用 Python 做影像處理實驗，並在 ESP32 上串接感測器和致動元件。
 
-公開作品涵蓋 Android、Django、C# 桌面與網路程式、Python 影像與機器學習、ESP32、OpenGL 及作業系統課程實作。可從本次產出的專案簡介彙總選擇作品，補充到個人作品清單。
+## 精選作品　<sub>Selected work</sub>
 
-## 既有專案說明
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Hi i am southdog0311 👋
+### [FridgeMates](https://github.com/southdog0311/FridgeMates)
 
+多人共用的冰箱與食物櫃。從掃描入庫、詢問取用到認領採購，讓每個人都能知道還剩多少、誰要補貨。
 
+`Kotlin` `Compose` `Firebase`
 
+[下載 Android 測試版 ↗](https://github.com/southdog0311/FridgeMates/releases/latest)
 
-- 📫 How to reach me: sam2227219@gmail.com
+</td>
+<td width="50%" valign="top">
 
+### [猜拳遊戲引擎](https://github.com/southdog0311/verilog-rock-paper-scissors)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=southdog0311&layout=compact&theme=tokyonight)
-![](https://visitor-badge.glitch.me/badge?page_id=sun0225SUN)
+把三種難度和前一局的平手策略寫成組合邏輯，再用兩組 testbench 自動比對每一回合的輸出。
 
-## 文件依據
+`Verilog` `RTL` `Testbench`
 
-本文件依公開主分支的目錄、既有文件與可讀取原始碼整理。上述指令與操作流程尚待實際環境驗證。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[GitHub 專案](https://github.com/southdog0311/southdog0311)
+### [影像浮水印](https://github.com/southdog0311/DWT-DCT-SVD-watermark)
+
+將浮水印嵌入影像，再經過壓縮、裁切、旋轉或加入雜訊，觀察影像品質與浮水印擷取結果的變化。
+
+`Python` `DWT` `DCT` `SVD`
+
+</td>
+<td width="50%" valign="top">
+
+### [ESP32 感測系統](https://github.com/southdog0311/esp32-intruder-detector)
+
+用超音波感測器偵測周圍狀態，將讀值連接到顯示器與伺服馬達，實作從感測到動作的完整流程。
+
+`ESP32` `Ultrasonic` `Servo`
+
+</td>
+</tr>
+</table>
+
+**其他實作**　[Linux Shell 與共享記憶體](https://github.com/southdog0311/linux-shell-shared-memory)　·　[Django 短網址](https://github.com/southdog0311/django-url-shortener-silk)　·　[OpenGL](https://github.com/southdog0311/openGL)
